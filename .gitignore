@@ -1,0 +1,12 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Variables de entorno con credenciales
+.env_atlassian
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
